@@ -1,0 +1,28 @@
+Focus on only 100 questions, but please include storage classes, volatile and constant keys, bitfields,  also, and remove 3d array concepts, instead of 3d make 2d or 1D is enough?
+
+please do.
+
+Do not say like this -> Claude's response could not be fully generated
+
+i only asking 100 Questions. This is the last chance for me. If I do not work, then again I should wait for tomorrow.
+
+please generate now only
+
+
+
+
+
+
+
+from Know for every program focus exclusively on the active #if 1 block in the file you are currently working on which i will asks u, u should provide this below data in simple way, and comments beside the lines of code in simple way to readable purpose, but do not preview in other way until i askes :-
+
+memory segments - first define every seg and define as per code.
+Storage classes -  first define every storage class and define as per code.
+which concepts i used about that line, for example this is array, this is string, this is sigle level ptr etc - > first define concept and define as per code.
+Timple complexity explain it in simple way -> explain it how it is.
+now code explaination.
+suggest preview in the way of optimize the code.
+just 1 simple theory example about that code where i can use that concept in real time embedded engineer. only 2 or 4 lines exaplin in simple way.
+do not give much answer make it understandable in simple way.
+
+just i will say "do" then u should provide that all data. if i askes cross questions then u should provide the perticular answer for that question OK.

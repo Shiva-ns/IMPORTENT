@@ -1,0 +1,6 @@
+1. CPPC -> In the context of AMD EPYC processors, CPPC stands for Collaborative Processor Performance Control. CPPC is an advanced feature that enhances the interaction between the operating system and the processor to achieve better power management and performance optimization.
+-> how it will work 
+  * 1. Dynamic Performance Scaling:
+CPPC allows the processor to dynamically adjust its performance states (P-states) based on the current workload. This means that the processor can increase its frequency and voltage for demanding tasks and reduce them for lighter tasks, optimizing performance and power usage in real-time.
+  * 2. Enhanced Power Management:
+By closely monitoring the processor's operating conditions (such as power consumption, thermal state, and workload demands), CPPC provides the OS with detailed information that helps in making more precise power management decisions.

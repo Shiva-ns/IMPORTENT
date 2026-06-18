@@ -1,0 +1,30 @@
+----------------------PCIe------------------------------------
+1. PCIe (Peripheral Component Interconnect Express) is a high-speed serial interface used to connect devices like GPUs, SSDs, and network cards to the CPU.
+
+2. The main components of PCIe architecture are Root Complex, Endpoint, and sometimes a PCIe Switch.
+
+3. The Root Complex is located inside the CPU or chipset and acts as the host controller for PCIe devices.
+
+4. The Endpoint is the actual device connected to PCIe, such as an NVMe SSD, GPU, or network card.
+
+5. PCIe communication happens through lanes, where each lane has one transmit pair and one receive pair for full-duplex communication.
+
+6. Multiple lanes such as x1, x4, x8, and x16 are used to increase bandwidth depending on the device requirement.
+
+7. When the system boots, PCIe performs Link Training using LTSSM to establish the communication link between the CPU and the device.
+
+8. After the link becomes active, the system performs PCIe Enumeration to discover connected PCIe devices.
+
+9. During enumeration, the system reads the Configuration Space to obtain the Vendor ID and Device ID of the device.
+
+10. The system assigns memory addresses to device registers using BAR (Base Address Registers).
+
+11. Communication between the CPU and PCIe devices happens using Transaction Layer Packets (TLP), such as Memory Read and Memory Write requests.
+
+12. For large data transfer, PCIe devices use DMA (Direct Memory Access) to move data directly between the device and system memory.
+
+13. DMA improves performance because the CPU does not need to move the data manually.
+
+14. After completing an operation, the PCIe device notifies the CPU using interrupts like MSI or MSI-X.
+
+15. Overall, PCIe provides a fast and efficient communication mechanism between the CPU and high-performance devices. 

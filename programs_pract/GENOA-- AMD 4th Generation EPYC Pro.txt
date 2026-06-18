@@ -1,0 +1,25 @@
+GENOA--> AMD 4th Generation EPYC Processor Platform “Genoa”
+
+* Based on AMD's Zen 4, microardhitecture, the 4th generation AMD EPYC processor platform code name Genoa targets 1P and 2P servers.
+*5nm lithography prossessor size.
+* It supports DDR5 memory speed upto 4800MT/s across twelve memory channels per processor.
+*up to 96 cores (192 threads).
+* 128 PCIe Gen 5 lanes.
+*64 lanes CXL(compute express link)
+
+-> target uses
+* Artificial intelligence
+* Multi-cloud workloads
+* HPC(High performance Computing)
+* 5G-ready networks
+* Next-genaration virtual networks
+-> At a glance 
+AMD 4th Generation EPYC™ (Genoa) 9004/8004 Series
+* supports up to 6TB of memory per processor
+* Supports DDR5 registered DIMMs1 up to 4800MT/s, equivalent to transfer        rates of 38.4GB/s per module. 
+
+
+->Memory architecture
+* 12 memory channels per processor
+* Up to 2 DIMMs per channel
+* Up to 24 DIMMs per processor

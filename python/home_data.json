@@ -1,0 +1,18 @@
+{
+  "members": [
+    {
+      "id": "f6069c7d68",
+      "name": "shiva",
+      "role": "Son",
+      "age": "25",
+      "occupation": "embedded engineer",
+      "phone": "9945361824",
+      "joined": "2026-04-26"
+    }
+  ],
+  "earnings": [],
+  "expenses": [],
+  "lending": [],
+  "tasks": [],
+  "shopping": []
+}

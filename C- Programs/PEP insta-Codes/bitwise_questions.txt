@@ -1,0 +1,33 @@
+Bit Manipulation Question List
+Basic Level
+
+Check if a number is Even or Odd.
+
+Get the n-th bit of a number.
+
+Set the n-th bit of a number (make it 1).
+
+Clear the n-th bit of a number (make it 0).
+
+Toggle the n-th bit (flip 0 to 1 or 1 to 0).
+
+Check if a number is a Power of Two.
+
+Swap two numbers without a temporary variable.
+
+Intermediate Level
+8. Count the total number of set bits (1s) in an integer.
+9. Find the only non-repeating element in an array where every other element repeats twice.
+10. Reverse the bits of a 32-bit unsigned integer.
+11. Clear the lowest set bit of a number.
+12. Check if a number's binary representation is a palindrome.
+13. Calculate the Hamming Distance between two integers.
+14. Multiply and Divide by powers of 2 using shifts.
+
+Advanced Level
+15. Find two non-repeating elements in an array where every other element repeats twice.
+16. Generate all subsets of a set using bit masking (Power Set).
+17. Find the next higher number with the same number of set bits.
+18. Find the maximum XOR value of any two numbers in an array.
+19. Divide two integers without using /, *, or % operators.
+20. Generate an n-bit Gray Code sequence.

@@ -1,0 +1,841 @@
+1. Lead Firmware Verification
+Hyderabad, India
+Engineering
+76964
+mail_outline
+Get future jobs matching this search
+
+or
+Job Description
+
+WHAT YOU DO AT AMD CHANGES EVERYTHING 
+
+At AMD, our mission is to build great products that accelerate next-generation computing experiences—from AI and data centers, to PCs, gaming and embedded systems. Grounded in a culture of innovation and collaboration, we believe real progress comes from bold ideas, human ingenuity and a shared passion to create something extraordinary. When you join AMD, you’ll discover the real differentiator is our culture. We push the limits of innovation to solve the world’s most important challenges—striving for execution excellence, while being direct, humble, collaborative, and inclusive of diverse perspectives. Join us as we shape the future of AI and beyond.  Together, we advance your career.  
+
+
+THE ROLE: 
+
+AMD is looking for a specialized software engineer who is passionate about improving the performance of key applications and benchmarks. You will be a member of a core team of incredibly talented industry specialists and will work with the very latest hardware and software technology.  
+
+ 
+
+THE PERSON: 
+
+The ideal candidate should be passionate about software engineering and possess leadership skills to drive sophisticated issues to resolution. Able to communicate effectively and work optimally with different teams across AMD.  
+
+ 
+
+KEY RESPONSIBILITIES:
+
+Board bring-up activities for Software components like bootloader, (Secure Bootloader components like Crypto Engines etc., platform managers (Power management, Clock management , system restarts/shutdowns etc.)
+Bring-up activities for Software stack for Linux and baremetal including Applications for ARM based boards and emulation platforms, Proto-typing platforms
+Develops and execute test plans to evaluate functionality, security, and efficiency of firmware utilizing emulation and evaluation boards for pre-silicon and post silicon verification.
+Analyzes, tracks, and debugs testing failures to determine corrective measures. Collaborates directly with development team to assess test plan requirements and resolve failures.
+Automate and the functional and System level tests using Python and integrate the same in Test Automation framework and maintain the Test artifacts for any updates in the Test cases or in Test framework
+Run the Regression tests, triage issues, create Defects in the system and wok with development team for closure. Drive dynamic code coverage for boot level Firmware using standard tools like LDRA etc.
+ 
+
+PREFERRED EXPERIENCE: 
+
+10-16 years of experience in Baremetal or Linux Kernel internals/driver development/application development.
+Proficient in C/C++ and embedded systems.
+Working experience in verification and testing of Embedded System software or firmware etc.
+Good experience in Device Driver Verification and validation on Linux, Bare metal, Real Time Operating Systems.
+Skills in compiling/building/cross-compiling, debugging, testing, deploying Bootloader, TF-A, Linux Kernel, Device tree, Middleware software, and BareMetal application images for board bring up activities through JTAG debuggers & Emulators using different boot modes
+Good understanding of any one of SoC/Processing Technologies like ARM/RISC-V/X86, MMU, Interrupt handling, Caches etc.
+Hands on with one or more peripherals/controllers like UART, I2C, SPI, USB, SD, eMMC, QSPI, PCIe etc.
+Define, Design and Develop manual/Automation test cases for Embedded system projects
+Programming skills in C/C++, Makefile, Linker file creation, scripting language Python/Shell/Tcl
+Experience in GIT environment and Test Automation framework – Pytest, Jenkins etc.
+Good to have exposure in design tools like VIVADO, VITIS, Configuration management tools like GIT/Perforce, JIRA, Confluence etc
+ 
+
+ACADEMIC CREDENTIALS: 
+
+Bachelor’s or Master's degree in Computer Science, Computer Engineering, Electrical Engineering, or equivalent 
+#LI-BM2
+
+
+
+2. PSP Firmware Engineer - Security Firmware
+Bangalore, India
+Engineering
+75413
+mail_outline
+Get future jobs matching this search
+
+or
+Job Description
+
+WHAT YOU DO AT AMD CHANGES EVERYTHING 
+
+At AMD, our mission is to build great products that accelerate next-generation computing experiences—from AI and data centers, to PCs, gaming and embedded systems. Grounded in a culture of innovation and collaboration, we believe real progress comes from bold ideas, human ingenuity and a shared passion to create something extraordinary. When you join AMD, you’ll discover the real differentiator is our culture. We push the limits of innovation to solve the world’s most important challenges—striving for execution excellence, while being direct, humble, collaborative, and inclusive of diverse perspectives. Join us as we shape the future of AI and beyond.  Together, we advance your career.  
+
+
+PSP Firmware Engineer - Security Firmware 
+
+ 
+ 
+
+THE ROLE:
+
+Work on the design, implementation, and validation of platform security features across pre-silicon and post-silicon stages. This role involves C-based firmware development, cryptographic and security flow implementation, and working in simulation, emulation, and silicon environments. You will collaborate with both on-shore and off-shore teams to ensure platform security and reliability.
+
+ 
+
+THE PERSON:
+
+We are looking for a motivated engineer who thrives in a fast-paced, team-oriented environment. You should be comfortable meeting deadlines, solving complex software problems, and collaborating across teams. Strong technical, communication, and interpersonal skills are essential.
+
+ 
+
+KEY RESPONSIBILITIES:
+
+Develop and validate firmware in C for platform security features.
+Test and verify cryptographic and hardware security flows in simulation, emulation, and silicon environments.
+Collaborate with on-shore and off-shore teams to deliver solutions on schedule.
+Conduct code reviews, create unit tests, and maintain technical documentation.
+Identify and implement improvements in security test flows, automation, and tools.
+ 
+
+PREFERRED EXPERIENCE:
+
+10 -15 years of experience in Security Firmware programming
+Strong programming skills in C
+Familiarity with processor architectures (x86, ARM/RISC) and embedded systems.
+Knowledge of cryptography and libraries such as OpenSSL.
+Good knowledge about silicon security subsystem / policy, root of trust, TPM/fTPM, Widevine.
+Experience with secure software development lifecycle, threat modeling, and CI/CD.
+Understanding of hardware security concepts like secure boot, key provisioning, and cryptographic acceleration.
+Exposure to simulation, emulation, or post-silicon environments.
+Experience collaborating with geographically distributed teams.
+Strong written and verbal communication skills in English.
+ 
+
+ 
+
+ACADEMIC CREDENTIALS:
+
+BS or MS in Computer Science, Computer Engineering, or Electrical Engineering preferred.
+LOCATION:
+
+Bengaluru
+
+
+3 . Lead Firmware Engineer
+Bangalore, India
+Engineering
+76516
+mail_outline
+Get future jobs matching this search
+
+or
+Job Description
+
+WHAT YOU DO AT AMD CHANGES EVERYTHING 
+
+At AMD, our mission is to build great products that accelerate next-generation computing experiences—from AI and data centers, to PCs, gaming and embedded systems. Grounded in a culture of innovation and collaboration, we believe real progress comes from bold ideas, human ingenuity and a shared passion to create something extraordinary. When you join AMD, you’ll discover the real differentiator is our culture. We push the limits of innovation to solve the world’s most important challenges—striving for execution excellence, while being direct, humble, collaborative, and inclusive of diverse perspectives. Join us as we shape the future of AI and beyond.  Together, we advance your career.  
+
+
+LEAD FIRMWARE ENGINEER 
+
+ 
+
+THE ROLE: 
+
+AMD’s Server Core Firmware team is looking for a firmware engineer to design, develop, and debug firmware solutions for the AMD Secure Encrypted Virtualization feature.  The engineer will develop new firmware and testsuites for new processors, collaborate with customers and partners on new initiatives, resolve technical challenges, and align efforts across engineering teams and business units within AMD.
+
+ 
+
+THE PERSON: 
+
+We are looking for a confident C/C++ developer that has experience working in firmware or device driver development in large scale products.  The AMD Secure Encrypted Virtualization and Trusted IO firmware is a critical component of AMD’s Confidential Computing Solution so experience or a strong desire to learn secure coding processes and basics of encryption technology are essential.  You must be a self-starter that collaborates well in a small team of driven engineers.  You will understand the importance of developer testing all changes.  Experience with virtualization, hypervisors/VMs, and Linux kernel is desired.
+
+
+REQUIREMENTS:
+
+7-12 years device driver, BIOS/UEFI, or embedded firmware development experience
+Proven foundation in C and C++ programming.
+Strong problem-solving skills.
+Experience with computer architecture.
+Experience with source control systems such as git.
+Industry experiences developing embedded firmware or device drivers.
+Experience with JTAG debuggers and other tools.
+Experience with pre-silicon development on FPGAs or simulation environments
+Experience with processor, board, or ASIC bring-up.
+An understanding of embedded firmware or device driver development.
+An understanding of assembly level programming and optimizations.
+An understanding of PCIe, TDISP, SPDM, Virtualization, and IOMMU
+Experiences working with RTOS and other embedded OS environments.
+ 
+
+PREFERRED QUALIFICATIONS
+
+Experience working on x86 server platforms.
+Excellent programming and debugging skill
+Well versed in software engineering practices.
+Experience with GoogleTest framework.
+Experience working with RTOS and other embedded OS environments.
+Experience with security related technologies such as Secure Boot, TPM, AES, DES, RSA, AMD Secure Memory Encryption, AMD Secure Encrypted Virtualization
+Experience with PCIe, TDISP, SPDM, Virtualization programming
+Experience with JTAG debuggers and other tools.
+Ability to work independently under tight deadlines, responding to changing business and technical conditions with minimal direction.
+Excellent communications skills: verbal, written and interpersonal.
+
+EDUCATIONAL CREDENTIALS:
+
+Bachelor’s or Master’s degree required
+
+
+
+
+4 . Debug and Triage Engineer
+Bangalore, India
+Engineering
+75399
+mail_outline
+Get future jobs matching this search
+
+or
+Job Description
+
+WHAT YOU DO AT AMD CHANGES EVERYTHING 
+
+At AMD, our mission is to build great products that accelerate next-generation computing experiences—from AI and data centers, to PCs, gaming and embedded systems. Grounded in a culture of innovation and collaboration, we believe real progress comes from bold ideas, human ingenuity and a shared passion to create something extraordinary. When you join AMD, you’ll discover the real differentiator is our culture. We push the limits of innovation to solve the world’s most important challenges—striving for execution excellence, while being direct, humble, collaborative, and inclusive of diverse perspectives. Join us as we shape the future of AI and beyond.  Together, we advance your career.  
+
+
+MTS level Design engineer:  
+
+ 
+
+Roles and Responsibilities: 
+
+We are looking for a dynamic, energetic and a strong Debug Engineer to join our growing team.  
+
+Technical leader responsible for System and Silicon Debug of AMD Embedded products. The successful candidate will work as part of the post-silicon validation group, facilitating all aspects of debug and resolution for system or silicon level failures working with engineering teams across AMD. Candidate will be immersed in challenging work, developing & executing debug strategy for optimal debug throughput on current product to meet project milestones at POR quality. The candidate should be able to work in a global environment while maintaining a synergetic culture.     
+
+As a key contributor to the success of AMD’s product, you will be part of a leading team to drive and improve AMD’s abilities to deliver the highest quality, industry leading technologies to market. As Debug and Triage Engineer you will be responsible for post-Silicon debug in the next generation of AMD’s flagship embedded CPU and APU products. In this role you will facilitate the debug efforts of a program to ensure the maximum debug throughput is achieved. The Debug engineer would be diligently tracking the statuses and action items spread across other relevant functional teams.  
+
+ 
+
+Individual requirements: 
+
+Bachelor’s or master’s degree in electronics and communications engineering 
+
+10+ years of experience in post-silicon validation and debug, specifically on x86 platforms 
+
+Strong understanding of System Architecture, x86 architecture, CPU subsystems, memory hierarchy, and I/O interfaces like PCIe, DDR, USB, ethernet 
+
+Proficiency in using lab tools: logic analyzers, protocol analyzers, oscilloscopes, etc. 
+
+Deep understanding of x86 FW and BIOS Architecture 
+
+Strong Expertise in X86 architecture, SoC design, memory, RAS & power management. 
+
+Experience with scripting languages (Python / Perl) for automation improvements. 
+
+Familiarity with firmware and low-level software interaction with hardware 
+
+Excellent problem-solving and analytical skills 
+
+Strong communication and cross-functional collaboration abilities 
+
+Must be extremely self-driven and be able to motivate junior team members to bring out productive, collaborative atmosphere. 
+
+Exposure to silicon debug tools like Intel Trace Hub, DCI, or similar 
+
+Experience with platform bring-up and BIOS/UEFI validation 
+
+  
+
+Key responsibilities: 
+
+Identify, isolate, and debug hardware and firmware issues using tools like Scan dump, Trace Tools, logic analyzers and oscilloscopes 
+
+Collaborate with design, firmware, and software teams to root-cause issues and drive fixes. 
+
+Create and maintain test scripts and automation frameworks for regression and stress testing 
+
+Analyze silicon behavior and correlate with pre-silicon models and simulations 
+
+Document validation results, debug findings, and provide detailed reports to stakeholders 
+
+Supporting bring-up activities and contribute to platform stability and readiness 
+
+  
+5 . Firmware Engineer (BIOS)
+Austin, Texas
+Engineering
+72462
+USD $130,080.00/Yr.
+USD $195,120.00/Yr.
+mail_outline
+Get future jobs matching this search
+
+or
+Job Description
+
+WHAT YOU DO AT AMD CHANGES EVERYTHING 
+
+At AMD, our mission is to build great products that accelerate next-generation computing experiences—from AI and data centers, to PCs, gaming and embedded systems. Grounded in a culture of innovation and collaboration, we believe real progress comes from bold ideas, human ingenuity and a shared passion to create something extraordinary. When you join AMD, you’ll discover the real differentiator is our culture. We push the limits of innovation to solve the world’s most important challenges—striving for execution excellence, while being direct, humble, collaborative, and inclusive of diverse perspectives. Join us as we shape the future of AI and beyond.  Together, we advance your career.  
+
+
+THE ROLE:
+
+AGESA BIOS team at AMD is looking for a software/firmware developer to join the team and help develop pre-OS BIOS firmware and silicon initialization code. As part of the role, the BIOS engineer will work closely with other firmware developers and architects in designing and implementing X86 and/or RISC-V firmware that spans pre- and post-silicon for all AMD business units. 
+
+ 
+
+THE PERSON:
+
+Passionate about firmware development on bare-metal or close to bare-metal environment. Need strong problem-solving skills, with a collaborative can-do attitude. Strong knowledge of computer architecture and low-level programming in C
+
+ 
+
+KEY RESPONSIBILITIES:
+
+Developing, porting, debugging, and documenting core firmware support for configuration and enablement of various features, including PCI Express and related functionality, DRAM technologies (DDR4, DDR5), internal graphics, IO virtualization, SOC power management, etc., on AMD Desktop, Mobile, and Enterprise SoCs
+Supporting emulation/simulation teams during pre-silicon phase to validate SOC hardware and firmware components.
+Working closely with hardware validation teams to verify and optimize performance of IP subsystems.
+Developing custom firmware features for internal and external customers.
+Engage with technical leads to understand firmware scope and work on implementation to meet schedules and milestones.
+Work with internal and external teams to ensure highest level of quality and satisfaction throughout firmware lifecycle.
+Must be well-organized, technically oriented, and a self-starter with a demonstrated ability to work collaboratively and coordinate activities with geographically distributed technical teams.
+Desire to work and succeed on fast-paced and highly dynamic environments
+ 
+
+PREFERRED EXPERIENCE:
+
+Development and support of multi-root PCI Express subsystems for Enterprise systems, including extensions such as Universal Backplane Management, Compute Express Link, hot-plug, etc.
+Strong background in computer architecture with familiarity in memory interleaving, system memory maps and NUMA domain concepts
+UEFI BIOS development experience with familiarity on at least one BIOS code base (AMI, Insyde or Phoenix BIOS)
+Familiarity with memory industry standards and technologies such as JEDEC, SPD Data, I2C/I3C, DDR4/5, LPDDR4/4x/5/5x UDIMM, RDIMM, LRDIMM, 3DS, ECC, Mode Registers, Self-Refresh, etc.
+Good understanding of firmware development cycle, integration, and verification/validation for pre-si and post-si for SoC designs.
+Expertise in low-level C programming & debugging for embedded systems.
+Ability to methodically root-cause complex failure mechanisms at the IP, subsystem and/or system level.
+Prior experience and/or exposure to testing platforms (Simulation and/or Emulation)
+Prior involvement in board, processor, or ASIC bring-up.
+Experience in hardware/software interfaces and debugging sophisticated issues in CPU and firmware using JTAG, source code debuggers and other tools.
+Experience with source control systems including git/github
+Excellent written and verbal communication and presentation skills.
+
+6 . Sr. Software System Designer
+Bangalore, India
+Engineering
+72745
+mail_outline
+Get future jobs matching this search
+
+or
+Job Description
+
+WHAT YOU DO AT AMD CHANGES EVERYTHING 
+
+At AMD, our mission is to build great products that accelerate next-generation computing experiences—from AI and data centers, to PCs, gaming and embedded systems. Grounded in a culture of innovation and collaboration, we believe real progress comes from bold ideas, human ingenuity and a shared passion to create something extraordinary. When you join AMD, you’ll discover the real differentiator is our culture. We push the limits of innovation to solve the world’s most important challenges—striving for execution excellence, while being direct, humble, collaborative, and inclusive of diverse perspectives. Join us as we shape the future of AI and beyond.  Together, we advance your career.  
+
+
+ 
+
+ 
+
+THE ROLE:   
+
+We are looking for a dynamic, energetic and skilled junior to mid-level Compiler Engineer to join our team at AOCC with a a strong background in compiler development, with 3+ of experience in the field. You will be responsible for contributing to the development and optimization of our compilers, with a focus on enhancing performance and functionality. Experience with open-source development, particularly with GCC and/or LLVM, is highly preferred..
+
+ 
+
+   
+
+KEY RESPONSIBILITIES:   
+
+Independently work on various compiler phases
+Contribute to open-source projects, particularly GCC and/or LLVM, by submitting patches, reviewing code, and engaging with the community.
+Analyze and resolve complex compiler-related issues, ensuring robust and efficient solutions.
+Stay updated with the latest advancements in compiler technology and incorporate relevant innovations into AOCC products.
+Contribute to the technical content of the compiler documentation/manuals.
+Develop a close working relationship with Compiler QA, Compiler Support and other performance/compiler teams
+   
+
+PREFERRED EXPERIENCE:   
+
+Expert in C/C++, preferably in production environments. Fortran is a plus.
+Excellent knowledge in various Compiler phases
+Hands on experience in any open source compilers (like GCC, LLVM etc)
+Excellent knowledge of micro-architectural features of modern microprocessors (eg; x86) is a plus
+Excellent programming/debugging skills even at the Assembly level.
+Good knowlege of scripting with Python, Shell, is an added advantage
+Experience with Linux and Windows environments
+Experience with software development process and tools such as debuggers and source code control systems a plus 
+Good interpersonal and communication (written and oral) skills
+Experience with parallel programming domain (OpenMP, MPI etc) is a plus
+
+7 . Firmware Engineer
+Austin, Texas
+Engineering
+76574
+USD $143,280.00/Yr.
+USD $214,920.00/Yr.
+mail_outline
+Get future jobs matching this search
+
+or
+Job Description
+
+WHAT YOU DO AT AMD CHANGES EVERYTHING 
+
+At AMD, our mission is to build great products that accelerate next-generation computing experiences—from AI and data centers, to PCs, gaming and embedded systems. Grounded in a culture of innovation and collaboration, we believe real progress comes from bold ideas, human ingenuity and a shared passion to create something extraordinary. When you join AMD, you’ll discover the real differentiator is our culture. We push the limits of innovation to solve the world’s most important challenges—striving for execution excellence, while being direct, humble, collaborative, and inclusive of diverse perspectives. Join us as we shape the future of AI and beyond.  Together, we advance your career.  
+
+
+THE ROLE: 
+
+AMD’s Server Security Processor team is looking for a firmware engineer to design, develop, debug, and integrate firmware solutions for components in the AMD SOC.  The engineer will assist in the component firmware internal release process, resolving complex issues on pre-production and sustaining products, developing high quality solutions, and aligning efforts across engineering teams within AMD. Expect high intensity daily triaging and rapid communication of status in cross component debug engagements.
+
+ 
+
+THE PERSON: 
+
+We are looking for a firmware development leader to design and implement embedded firmware to enable a wide range of power, performance, and security features.  The successful candidate will employ solid design methodologies, deep technical knowledge, and well-honed debug skills across multiple FW components to ensure on-schedule, defect-free system firmware product development, enabling critical firmware development to data center customers.
+
+ 
+
+The engineer will engage as an active team player, driving cross team development, provide leadership to developers, and always be ready to take on new challenges.  There is an opportunity to provide technical leadership and guidance to developers, program managers, and people managers.  The engineer will participate in design reviews, firmware quality improvements, and architectural discussions.
+
+ 
+
+REQUIREMENTS:
+
+Strong problem-solving skills.
+Experience with x86, ARM and/or RISC-V architecture.
+Experience embedded firmware and/or device driver development.
+Experience with pre-silicon development on FPGAs or simulation environments.
+Experience with board, processor, or ASIC bring-up.
+Experience with DDR, SPI, eSPI, I2C, LPC, and PCIe.
+Experience in hardware/software interfaces and debugging sophisticated issues in CPU and firmware using JTAG, source code debuggers and other tools is a must.
+Experience with source control systems such as svn or git.
+Experiences working with RTOS and other embedded OS environments.
+Complete mastery of C programming language with recent programming experience.
+Highly responsive, transparent, and proactive communication.
+Consistent availability.
+ 
+
+PREFERRED QUALIFICATIONS
+
+Experience working on server platforms.
+Well versed in software engineering practices.
+Ability to work independently under tight deadlines, responding to changing business and technical conditions with minimal direction.
+Experienced in BIOS/Firmware Development
+Excellent communications skills: verbal, written and interpersonal.
+ 
+
+8 . Sr. Sys/Test Validation Eng.
+Bangalore, India
+Engineering
+74315
+mail_outline
+Get future jobs matching this search
+
+or
+Job Description
+
+WHAT YOU DO AT AMD CHANGES EVERYTHING 
+
+At AMD, our mission is to build great products that accelerate next-generation computing experiences—from AI and data centers, to PCs, gaming and embedded systems. Grounded in a culture of innovation and collaboration, we believe real progress comes from bold ideas, human ingenuity and a shared passion to create something extraordinary. When you join AMD, you’ll discover the real differentiator is our culture. We push the limits of innovation to solve the world’s most important challenges—striving for execution excellence, while being direct, humble, collaborative, and inclusive of diverse perspectives. Join us as we shape the future of AI and beyond.  Together, we advance your career.  
+
+
+Sr. Sys/Test Validation Eng.
+
+ 
+
+THE ROLE:  
+
+We are looking for a dynamic, energetic Systems Test Validation Engineer to join our growing team. In this role, you will have the opportunity to work on the development of methodologies, the execution of system integration plans, and debugging of failures. As a key contributor you will collaborate with Architecture, Design, and Pre-silicon integration teams to improve post-silicon test content and provide feedback for future debug and test features. You will use and apply emulation and platform level tools and techniques to ensure zero quality escapes. 
+
+ 
+
+THE PERSON:  
+
+As a Systems Test Validation Engineer, you will deliver our next generation of system tests for our products. In this high visibility position, your systems engineering expertise will be necessary to find and resolve silicon platform issues. 
+
+  
+
+KEY RESPONSIBILITIES:  
+
+Create and execute test procedures to validate the design of various GPU (Graphics Processing Units) components and features  
+Translate GPU, CPU (Central Processing Unit), chipset, graphics card, motherboard design specs into a robust system integration test plan 
+Make improvements to system level integration test strategies, methodologies, and processes 
+Collaboration with multi-functional HW and SW teams to debug and tackle complex issues 
+Develop and improve automation features according to requirements 
+Work with IP (Intellectual Property) designers to build knowledge of internal designs 
+Work with AI governance, adapt AI tools to increase efficacy of QA process
+PREFERRED EXPERIENCE:  
+
+Post-silicon system integration 
+Expertise with pre-silicon environments (Verification, Emulation, Bring-Up)   
+Hands on experience in BIOS, BMC, PCIe, Ethernet, RDMA, Post Silicon Validation.
+Debugging skills at SoC (System on a Chip) and System level 
+Experience with Computer Architecture concepts and silicon features 
+Ability to program in C, C++, and scripting languages (Python, Perl, etc.) 
+Computer enthusiasts and excellent knowledge of current leading PC (Personal Computer) technology 
+Effective communication skills including influencing and working across large multi-functional HW, SW, architecture teams 
+ACADEMIC CREDENTIALS:  
+
+Bachelor’s or master’s degree in related discipline preferred with 12+yrs of experience.
+
+ 
+9 . Product Application Engineer- BIOS and Systems Engineer
+Bangalore, India
+Engineering
+75479
+mail_outline
+Get future jobs matching this search
+
+or
+Job Description
+
+WHAT YOU DO AT AMD CHANGES EVERYTHING 
+
+At AMD, our mission is to build great products that accelerate next-generation computing experiences—from AI and data centers, to PCs, gaming and embedded systems. Grounded in a culture of innovation and collaboration, we believe real progress comes from bold ideas, human ingenuity and a shared passion to create something extraordinary. When you join AMD, you’ll discover the real differentiator is our culture. We push the limits of innovation to solve the world’s most important challenges—striving for execution excellence, while being direct, humble, collaborative, and inclusive of diverse perspectives. Join us as we shape the future of AI and beyond.  Together, we advance your career.  
+
+
+AMD is looking for an experienced individual to take-up the exciting role of applications engineer in the growing Embedded Business Unit and work on bleeding-edge technology. You will be responsible for scoping, hands-on debugging and resolving multi-disciplinary customer issues across different market segments and products. You will work closely with software development teams to understand the software design, architecture, use-cases and implementation and then enable the customers in applications of this software into their differentiated innovative products. You will also help in development of critical customer features, authoring and presenting application notes and technical training for AMD field and customer teams.
+
+ 
+
+Role & Responsibilities:
+
+Hands-on coding/debugging and resolution of customer issues, analysis and enablement of customer use-cases and feeding back the patches/fixes to the mainline SW.
+Bring-up customer boards with Linux kernel and device drivers working as reference boards.
+Serve as consultant to FAE, customers and partners as the subject matter expert in the area of BIOS/Firmware
+Achieve maximum platform/silicon entitlement in customer products through power and performance, driver optimization.
+Author applications notes and present training sessions to enable field teams, customers and partners.
+Prepare and deploy packages of different Linux distros integrating different components.
+Maintain domain expertise on new technologies by working closely with software/technology development teams on specific projects and participating in trainings, boot-camps etc.
+Requirements:
+
+Engineering degree in CS/EE with 15+ years of relevant experience.
+Familiarity with at least one BIOS code base (AMI, Insyde, Phoenix, Coreboot BIOS,)
+Knowledge of ACPI, USB, NVMe, SATA, PCIe and other PC industry standards
+Knowledge of protocols including I2c, SPI, UART, etc. is expected.
+Hands on experience with hardware debugging tools like AMD HDT, ITP, Arium, etc.
+Hands-on experience required to support customers throughout product production, including board bring-up, custom feature development, and issue resolution.
+Hands on experience working with Reference Boards.
+Able to read and interpret hardware schematics. Experience with FPGA firmware is a plus.
+Expert in C language; knowledge of x86 assembly
+Hands-on knowledge of embedded software debugging techniques both from the hardware and BIOS perspective.
+Good knowledge of CPU system architecture and HW platforms based on x86.
+Agile and adaptable to changing customer requirements with ability to scope the work and drive closure.
+Experience working in a multi-site and multi-cultural environment and ability to travel as needed.
+Experience in customer facing role (application engineering) will be a big plus.
+Team player with passion and hunger to do whatever it takes for business success.
+Excellent communication and evangelizing skills with an entrepreneurial spirit to produce results.
+
+
+10 . Senior Windows, Ethernet Driver Development
+Bangalore, India
+Engineering
+75474
+mail_outline
+Get future jobs matching this search
+
+or
+Job Description
+
+WHAT YOU DO AT AMD CHANGES EVERYTHING 
+
+At AMD, our mission is to build great products that accelerate next-generation computing experiences—from AI and data centers, to PCs, gaming and embedded systems. Grounded in a culture of innovation and collaboration, we believe real progress comes from bold ideas, human ingenuity and a shared passion to create something extraordinary. When you join AMD, you’ll discover the real differentiator is our culture. We push the limits of innovation to solve the world’s most important challenges—striving for execution excellence, while being direct, humble, collaborative, and inclusive of diverse perspectives. Join us as we shape the future of AI and beyond.  Together, we advance your career.  
+
+
+Windows Driver Development Engineer
+
+ 
+
+THE ROLE: 
+
+The right engineer will drive the success of power IP (Intellectual Property) and features in AMD (Advanced Micro Devices) products through leadership & coordination, resolution of technical dependencies, and achievement of schedule commits. This is a high-visibility and widely multi-functional role, spanning pre-silicon architecture to post-silicon implementation & product delivery.   
+
+ 
+
+THE PERSON: 
+
+Your curiosity will drive your learning and innovation to improve how we as a group, and an organization, can get better every day. Your peers will provide you a results-oriented and encouraging environment for your career growth, fueling your opportunity to be a part of Delighting Our Customers.   
+
+ 
+
+KEY RESPONSIBILITIES: 
+
+Develop and maintain Windows XGBE drivers for AMD EPYC and embedded platforms. 
+Enable support for multiple PCI device IDs and ensure parity with Linux driver capabilities.
+Coordinate with WHQL and installer teams to release signed drivers and resolve certification issues.
+Debug and fix issues across WHQL and non-WHQL driver builds, including port flapping and enumeration defects.
+Sustain the design, development, integration, testing, and deployment of AMD solutions
+ 
+
+PREFERRED EXPERIENCE: 
+
+9+ years in Windows driver development, preferably with AMD or similar x86 platforms.
+Strong experience in Windows networking driver development.
+Experience in Windows kernel-mode driver development (WDM, KMDF, UMDF).
+Proficiency in C/C++ and debugging tools (WinDbg, TraceView).
+Experience in analyzing and debugging kernel crash dumps (WinDBG).
+Familiarity with PCIe enumeration, device ID handling, and WHQL certification processes.
+Experience with Ethernet MAC/PHY integration and redriver configuration.
+Knowledge in IO modules like i2c, smbus, uart is added advantage.
+ 
+
+11 . ystems Validation Engineer
+Austin, Texas
+Engineering
+73336
+USD $93,760.00/Yr.
+USD $140,640.00/Yr.
+mail_outline
+Get future jobs matching this search
+
+or
+Job Description
+
+WHAT YOU DO AT AMD CHANGES EVERYTHING 
+
+At AMD, our mission is to build great products that accelerate next-generation computing experiences—from AI and data centers, to PCs, gaming and embedded systems. Grounded in a culture of innovation and collaboration, we believe real progress comes from bold ideas, human ingenuity and a shared passion to create something extraordinary. When you join AMD, you’ll discover the real differentiator is our culture. We push the limits of innovation to solve the world’s most important challenges—striving for execution excellence, while being direct, humble, collaborative, and inclusive of diverse perspectives. Join us as we shape the future of AI and beyond.  Together, we advance your career.  
+
+
+THE ROLE:  
+
+ 
+
+We are seeking a collaborative and motivated Systems Validation Engineer to join our team. In this role, you will develop and execute methodologies and test content for system-level hardware, firmware and software validation on machine learning systems built with AMD’s technologies. You’ll work closely with architecture, design, and post-silicon teams to identify and resolve complex systems, improving future debug and test features. This position involves developing automation, refining validation processes, executing test cases, analyzing data, removing defects, and driving system-level quality across AMD’s product portfolio. We welcome applicants from diverse backgrounds who bring curiosity, technical depth, and a commitment to innovation.
+
+ 
+
+THE PERSON:
+
+ 
+
+As a Systems Validation Engineer, you will deliver our next generation of system tests for our products. In this high visibility position, your systems engineering expertise will be necessary to find and resolve system’s HW, FW and SW issues. 
+
+  
+
+KEY RESPONSIBILITIES:
+
+ 
+
+Create and execute test procedures to validate the design of various system components on the next generation of machine learning architectures. This includes all components of servers including CPU/GPU/Memory/BIOS/BMC/IO/storage/networking, etc.
+Translating system specs into a robust system integration test plan 
+Make improvements to system level integration test strategies, methodologies, and processes 
+Collaboration with multi-functional HW and SW teams to debug and tackle complex issues, and drive them to closure
+Confidently describe test procedures and issues to internal and external stakeholders
+Installation and management of computer operating systems
+Develop and improve automation features according to requirements
+ 
+
+PREFERRED EXPERIENCE:  
+
+Post-silicon system integration, system testing
+Debugging skills at SoC (System on a Chip) and System level 
+Experience with Computer Architecture concepts and silicon features 
+Prior experience working on servers
+Ability to program in Python is a must. Other languages are bonus.
+Fundamental knowledge of virtual machines and hyper-visors
+Computer enthusiasts and excellent knowledge of current machine learning technologies in the data center.
+Effective communication skills including influencing and working across large multi-functional HW, SW, architecture teams 
+
+12 . Lead System Debug Engineer - Server Validation
+Austin, Texas
+Engineering
+76272
+USD $157,040.00/Yr.
+USD $235,560.00/Yr.
+mail_outline
+Get future jobs matching this search
+
+or
+Job Description
+
+WHAT YOU DO AT AMD CHANGES EVERYTHING 
+
+At AMD, our mission is to build great products that accelerate next-generation computing experiences—from AI and data centers, to PCs, gaming and embedded systems. Grounded in a culture of innovation and collaboration, we believe real progress comes from bold ideas, human ingenuity and a shared passion to create something extraordinary. When you join AMD, you’ll discover the real differentiator is our culture. We push the limits of innovation to solve the world’s most important challenges—striving for execution excellence, while being direct, humble, collaborative, and inclusive of diverse perspectives. Join us as we shape the future of AI and beyond.  Together, we advance your career.  
+
+
+ 
+
+  
+
+THE ROLE:   
+
+The technical leader will be responsible for System and Silicon debug of AMD EPYC Server & AMD Instinct products. The successful candidate will work as part of the post-silicon validation group; facilitating all aspects of debug and resolution for system level failures working with engineering teams across AMD. Candidate will be immersed in challenging system debug work as well as developing & executing debug strategy for optimal debug throughput on current product to meet milestones at POR quality. The system debug lead will also help in driving improvements to future debug methodology. The candidate should be able to work in a global environment while maintaining a synergetic culture.  
+
+  
+
+THE PERSON:  
+
+We are looking for a disciplined and dynamic, Lead System Debug Engineer - Sever Validation to join our growing post-Si debug team supporting the next generation of AMD’s flagship server CPU & Instinct products. As a diligent leader in Systems Design Engineering, you will drive balanced, scalable, and automated solutions to avail optimal debug throughput. In this high visibility position, you will be part of a leading team to innovate and improve AMD’s abilities to deliver the highest quality, industry leading technologies to market. Your technical leadership skills, validation and debug expertise will be necessary towards product development, definition, root cause and resolution. Your agility and collaborative approach will be essential to work with with System Validation & Engineering teams and other stakeholders (System Architects, IP design, SoC, FW, SW, manufacturing). 
+
+  
+
+KEY RESPONSIBILITIES:  
+
+Debug issues found during Silicon bring-up, Post-Silicon Validation, and production phases of SOC programs. 
+Lead complex debug efforts for internal Silicon findings to identify root cause and resolution. 
+Ensure issues are solved on time with quality.    
+Manage and track technical issues, risks and priorities to un-gate program milestones.
+Publish debug program indicators to identify major roadblocks and drive changes to improve debug throughput. 
+Manage customer and executive communications, including program status, risks and opportunities. 
+Drive technical innovation to improve AMD’s capabilities across triage & debug, including tool, script development, technical and procedural methodology enhancement, and various internal and cross-functional technical initiatives 
+  Work with multiple teams across global time zones
+ 
+
+PREFERRED EXPERIENCE:  
+
+Strong analytical/problem-solving skills and pronounced attention to details 
+15+ years or more of experience in validation roles involving debugging OS, FW, Silicon, and HW issues. 
+Understanding of PC industry standard busses and their software stack, such as PCIe, CXL. 
+Strong knowledge of X86 architecture, SoC design, memory, RAS & power management
+Extensive knowledge of system architecture, technical debug, and validation strategy 
+Good understanding and experience in platform/ system level debug, Operating System, Device Drivers and System BIOS interactions.
+Excellent communication and coordination skills. 
+Detailed oriented, highly organized, able to prioritize, and juggle multiple work streams to tight deadlines.
+Experience in technical program management.
+A thorough understanding of datacenter industry technologies and their software stack.
+Must be a self-starter, and able to independently drive tasks to completion 
+
+13 . irmware BIOS Engineer
+Austin, Texas
+Engineering
+76326
+USD $130,080.00/Yr.
+USD $195,120.00/Yr.
+mail_outline
+Get future jobs matching this search
+
+or
+Job Description
+
+WHAT YOU DO AT AMD CHANGES EVERYTHING 
+
+At AMD, our mission is to build great products that accelerate next-generation computing experiences—from AI and data centers, to PCs, gaming and embedded systems. Grounded in a culture of innovation and collaboration, we believe real progress comes from bold ideas, human ingenuity and a shared passion to create something extraordinary. When you join AMD, you’ll discover the real differentiator is our culture. We push the limits of innovation to solve the world’s most important challenges—striving for execution excellence, while being direct, humble, collaborative, and inclusive of diverse perspectives. Join us as we shape the future of AI and beyond.  Together, we advance your career.  
+
+
+THE ROLE: 
+
+We are looking for a Firmware BIOS Engineer with an obsession for firmware. As part of the role, this engineer will work closely with other firmware engineers, developers and architects across various IPs in designing and implementing firmware that spans pre-silicon and post-silicon for all AMD SoCs.  
+
+ 
+
+The position is in the Embedded Solutions Group. Embedded business unit for x86 networking, storage and automotive products. The Customer Applications Engineering team (CAE) is a global organization that works directly with Field Application Engineers, R&D Engineers, and customers to design, integrate and launch new customer products and resolve reported issues. 
+
+ 
+
+THE PERSON: 
+
+You are passionate about firmware development with creative and effective problem-solving skills, a motivated, self-starter who can work both independently and collaboratively in fast paced environments. You have excellent technical communication, interpersonal and leadership skills. 
+
+ 
+
+KEY RESPONSIBILITIES: 
+
+Lead Engineer responsible for designing, developing, debugging, verifying and/or validating firmware, software and/or hardware 
+Lead day-to-day firmware development work 
+Provide consultation to internal and external customers regarding AMD features and programming requirements 
+Provide guidance to ODM/OEM customers on effectively integrating AMD processor into networking, storage and automotive products and custom designs. Guidance consists of architecture reviews, design support, and training customers on product features. Analyze, debug, root cause issues found with AMD processor enabled platform and work with appropriate development teams to provide a solution. Train field sales and support staff in the features and uses of AMD products
+ 
+
+PREFERRED EXPERIENCE: 
+
+Multiple prior years of related firmware experience combined with technical education within the semiconductor industry  
+Expert level experience producing quality firmware 
+Expertise in design and debugging firmware, Coreboot, UEFI BIOS, Linux kernel and/or OS issues in SoC and Platform
+Experience with x86 CPU/APU architectures and associated compile tools
+Knowledge of industry standard IO interfaces, storage, memory, PCIe Gen3/4/5, 1/2.5/10G Ethernet
+Ability to communicate technical issues and solutions with the customer and internal teams
+ 
+
+ACADEMIC CREDENTIALS: 
+
+Bachelors or Masters degree (preferred) in Computer Science, Computer Engineering, Electrical Engineering, or equivalent 
+ 
+
+LOCATION: 
+
+ Austin, Texas (Only)
+ 
+
+This role is not eligible for visa sponsorship.
+
+
+#LI-RW1
+
+#LI-HYBRID
+
+
+Benefits offered are described:  AMD benefits at a glance.
+
+ 
+
+AMD does not accept unsolicited resumes from headhunters, recruitment agencies, or fee-based recruitment services. AMD and its subsidiaries are equal opportunity, inclusive employers and will consider all applicants without regard to age, ancestry, color, marital status, medical condition, mental or physical disability, national origin, race, religion, political and/or third-party affiliation, sex, pregnancy, sexual orientation, gender identity, military or veteran status, or any other characteristic protected by law.   We encourage applications from all qualified candidates and will accommodate applicants’ needs under the respective laws throughout all stages of the recruitment and selection process.
+
+ 
+
+AMD may use Artificial Intelligence to help screen, assess or select applicants for this position.  AMD’s “Responsible AI Policy” is available here.
+
+ 
+
+This posting is for an existing vacancy.
+
+Apply
+
+14 . Firmware Engineer
+Austin, Texas
+Engineering
+76574
+USD $143,280.00/Yr.
+USD $214,920.00/Yr.
+mail_outline
+Get future jobs matching this search
+
+or
+Job Description
+
+WHAT YOU DO AT AMD CHANGES EVERYTHING 
+
+At AMD, our mission is to build great products that accelerate next-generation computing experiences—from AI and data centers, to PCs, gaming and embedded systems. Grounded in a culture of innovation and collaboration, we believe real progress comes from bold ideas, human ingenuity and a shared passion to create something extraordinary. When you join AMD, you’ll discover the real differentiator is our culture. We push the limits of innovation to solve the world’s most important challenges—striving for execution excellence, while being direct, humble, collaborative, and inclusive of diverse perspectives. Join us as we shape the future of AI and beyond.  Together, we advance your career.  
+
+
+THE ROLE: 
+
+AMD’s Server Security Processor team is looking for a firmware engineer to design, develop, debug, and integrate firmware solutions for components in the AMD SOC.  The engineer will assist in the component firmware internal release process, resolving complex issues on pre-production and sustaining products, developing high quality solutions, and aligning efforts across engineering teams within AMD. Expect high intensity daily triaging and rapid communication of status in cross component debug engagements.
+
+ 
+
+THE PERSON: 
+
+We are looking for a firmware development leader to design and implement embedded firmware to enable a wide range of power, performance, and security features.  The successful candidate will employ solid design methodologies, deep technical knowledge, and well-honed debug skills across multiple FW components to ensure on-schedule, defect-free system firmware product development, enabling critical firmware development to data center customers.
+
+ 
+
+The engineer will engage as an active team player, driving cross team development, provide leadership to developers, and always be ready to take on new challenges.  There is an opportunity to provide technical leadership and guidance to developers, program managers, and people managers.  The engineer will participate in design reviews, firmware quality improvements, and architectural discussions.
+
+ 
+
+REQUIREMENTS:
+
+Strong problem-solving skills.
+Experience with x86, ARM and/or RISC-V architecture.
+Experience embedded firmware and/or device driver development.
+Experience with pre-silicon development on FPGAs or simulation environments.
+Experience with board, processor, or ASIC bring-up.
+Experience with DDR, SPI, eSPI, I2C, LPC, and PCIe.
+Experience in hardware/software interfaces and debugging sophisticated issues in CPU and firmware using JTAG, source code debuggers and other tools is a must.
+Experience with source control systems such as svn or git.
+Experiences working with RTOS and other embedded OS environments.
+Complete mastery of C programming language with recent programming experience.
+Highly responsive, transparent, and proactive communication.
+Consistent availability.
+ 
+
+PREFERRED QUALIFICATIONS
+
+Experience working on server platforms.
+Well versed in software engineering practices.
+Ability to work independently under tight deadlines, responding to changing business and technical conditions with minimal direction.
+Experienced in BIOS/Firmware Development
+Excellent communications skills: verbal, written and interpersonal.

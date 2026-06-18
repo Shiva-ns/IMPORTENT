@@ -1,0 +1,172 @@
+{
+  "members": [
+    {
+      "id": "53057f673f",
+      "name": "rakesh",
+      "role": "Other",
+      "age": "20",
+      "occupation": "software engineer",
+      "phone": "834568927",
+      "joined": "2026-04-30"
+    },
+    {
+      "id": "54a932d5b1",
+      "name": "vinay gowda",
+      "role": "Son",
+      "age": "27",
+      "occupation": "bench in VLSI",
+      "phone": "9380834325",
+      "joined": "2026-04-30"
+    },
+    {
+      "id": "56cbb4646c",
+      "name": "pradeep",
+      "role": "Uncle",
+      "age": "35",
+      "occupation": "civil engineer",
+      "phone": "9945634519",
+      "joined": "2026-04-30"
+    },
+    {
+      "id": "577d9381a1",
+      "name": "shiva",
+      "role": "Other",
+      "age": "15",
+      "occupation": "engineer",
+      "phone": "9945361824",
+      "joined": "2026-04-30"
+    }
+  ],
+  "earnings": [
+    {
+      "id": "59ee8b1713",
+      "member": "rakesh",
+      "amount": 90000.0,
+      "source": "Salary",
+      "date": "2026-05-01",
+      "note": "1"
+    },
+    {
+      "id": "5b2b96d96c",
+      "member": "vinay gowda",
+      "amount": 30000.0,
+      "source": "Salary",
+      "date": "2026-05-01",
+      "note": "1"
+    },
+    {
+      "id": "5c49a7b1de",
+      "member": "pradeep",
+      "amount": 65000.0,
+      "source": "Salary",
+      "date": "2026-05-01",
+      "note": "1"
+    },
+    {
+      "id": "5d2e4997ba",
+      "member": "shiva",
+      "amount": 25000.0,
+      "source": "Salary",
+      "date": "2026-05-01",
+      "note": "1"
+    },
+    {
+      "id": "6071c5bfdb",
+      "member": "rakesh",
+      "amount": 20000.0,
+      "source": "Rent",
+      "date": "2026-05-01",
+      "note": "2"
+    },
+    {
+      "id": "611fa8609f",
+      "member": "rakesh",
+      "amount": 10000.0,
+      "source": "Interest",
+      "date": "2026-05-01",
+      "note": "3"
+    },
+    {
+      "id": "61e6a28afc",
+      "member": "pradeep",
+      "amount": 20000.0,
+      "source": "Other",
+      "date": "2026-05-01",
+      "note": "2"
+    }
+  ],
+  "expenses": [
+    {
+      "id": "6619cdffc2",
+      "member": "rakesh",
+      "amount": 20000.0,
+      "category": "Medical",
+      "description": "body check up",
+      "datetime": "2026-05-01"
+    },
+    {
+      "id": "66f1832d50",
+      "member": "rakesh",
+      "amount": 10000.0,
+      "category": "Other",
+      "description": "pg",
+      "datetime": "2026-05-01"
+    },
+    {
+      "id": "67faa9bfb9",
+      "member": "rakesh",
+      "amount": 10000.0,
+      "category": "Other",
+      "description": "transport, entertinment",
+      "datetime": "2026-05-01"
+    },
+    {
+      "id": "6ad9fca7fb",
+      "member": "pradeep",
+      "amount": 20000.0,
+      "category": "Other",
+      "description": "chit fund",
+      "datetime": "2026-05-01"
+    },
+    {
+      "id": "6bc35c8581",
+      "member": "pradeep",
+      "amount": 20000.0,
+      "category": "Household",
+      "description": "house",
+      "datetime": "2026-05-01"
+    },
+    {
+      "id": "6d37d44f85",
+      "member": "pradeep",
+      "amount": 12000.0,
+      "category": "Utilities",
+      "description": "child: diapers, lotions.",
+      "datetime": "2026-05-01"
+    }
+  ],
+  "lending": [],
+  "tasks": [
+    {
+      "id": "722751b992",
+      "member": "rakesh",
+      "name": "jog for 3km",
+      "category": "Exercise",
+      "date": "2026",
+      "note": "3",
+      "done": true,
+      "completedAt": "2026-04-30 13:42"
+    },
+    {
+      "id": "738112f6df",
+      "member": "pradeep",
+      "name": "farming",
+      "category": "Other",
+      "date": "2026",
+      "note": "3",
+      "done": true,
+      "completedAt": "2026-04-30 13:45"
+    }
+  ],
+  "shopping": []
+}

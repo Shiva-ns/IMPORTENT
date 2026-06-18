@@ -1,0 +1,24 @@
+1. CPU: Central Processing Unit: 
+Example Purpose: Running general-purpose applications on a computer, such as web browsers, word processors, and spreadsheet software. The CPU handles tasks like calculations, data processing, and overall system management.
+
+2. GPU: Graphics Processing Unit:
+Example Purpose: Accelerating graphics-intensive applications, such as video games, 3D modeling software, and image/video editing tools. The GPU specializes in rendering graphics, handling complex visual computations, and improving overall visual performance.
+
+3. APU: Accelerated Processing Unit:
+Example Purpose: Powering multimedia and gaming experiences on devices like laptops and gaming consoles. APUs integrate CPU and GPU components on a single chip, providing enhanced graphics capabilities while also handling general computing tasks.
+
+4. NPU: Neural Processing Unit:
+Example Purpose: Accelerating artificial intelligence (AI) and machine learning (ML) tasks, such as image recognition, natural language processing, and deep learning algorithms. NPUs are designed to efficiently process large amounts of data for AI inference and training tasks.
+
+5. TPU: Tensor Processing Unit:
+Example Purpose: Enhancing performance for deep learning workloads in data centers and cloud computing environments. TPUs are specialized hardware accelerators developed by Google for tasks involving tensor operations, commonly used in neural network computations.
+
+Secure Processing Unit (SPU): 
+Example Purpose: Focuses on security-related tasks, such as encryption, secure boot processes, and secure data storage, to protect sensitive information and ensure system integrity.
+
+
+--> Server Motherboard Components<--
+
+
+
+

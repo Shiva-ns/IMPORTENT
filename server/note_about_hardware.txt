@@ -1,0 +1,226 @@
+-->SERVER<--
+  * A server is a system (software and suitable computer hardware)
+   that 
+responds to requests across a computer network to provide, or help to provide, a network service. 
+--->Diffrent size os servers
+• Rack server
+• Tower server
+• Miniature (home) servers
+• Mini Rack server
+• Blade server
+• Mobile server
+
+-->AMD Epyc CPU generations
+
+1. Naples (First Generation):7001 series
+  *Released in 2017.
+  *Based on the "Zen" microarchitecture (Zen 1).
+  *Manufactured using a 14nm process node.
+  *Introduced up to 32 cores and 64 threads per socket.
+  *clock speed 2.0 GHz to 3.2 GHz.
+  *It supports DDR4(Double Data Rate 4 Synchronous Dynamic Random-Access) 
+   and also it supports up to 2400MT/s and 16 X DIMM's slots 8-channels DDR4, RDIMM /  LRDIMM.
+  *L3 cache memory supports  32  to 64mb.
+  *All the CPUs support 128 PCIe 3.0 lanes.
+  *And TDP(Thermal dissipation power) supports from 120 W to 200W.
+  *Socket SP3 (LGA(land grid array (LGA))).
+
+2. Rome (Second Generation):7002 series
+  *Released in 2019.
+  *Based on the "Zen 2" microarchitecture.
+  *Manufactured using a 7nm process node.
+  *Introduced up to 64 cores and 128 threads per socket.
+  *clock speed 2.0 GHz to 3.9 GHz.
+  *Significant improvements in performance per watt and instructions per clock (IPC).
+  *It supports DDR4(Double Data Rate 4 Synchronous Dynamic Random-Access)
+   and also it supports up to 3200 MT/s and 16 X DIMM's slots 8-channels DDR4, RDIMM /  LRDIMM.
+
+  *L3 cache memory supports  32  to 256mb.
+  *All the CPUs support 128 PCIe 3.0 lanes.
+  *And TDP(Thermal dissipation power) supports from 120 W to 280W.
+  *Socket SP3 (LGA(land grid array (LGA))).
+
+3. Milan (Third Generation) and Milan-X:7003 series
+  *Released in 2020 and 2022.
+  *Based on the "Zen 3" microarchitecture.
+  *Manufactured using a 7nm process node.
+  *Introduced up to 64 cores and 128 threads per socket.
+  *clock speed 2.2 GHz to 4.0 GHz.
+  *Enhanced performance, improved efficiency, and new features like AMD Infinity Guard.
+  *It supports DDR4(Double Data Rate 4 Synchronous Dynamic Random-Access) 
+   and also it supports up to 3200 MT/s.
+  *L3 cache memory supports  256 MB to 768 MB.
+  *All the CPUs support 128 PCIe 4.0 lanes.
+  *And TDP(Thermal dissipation power) supports from 120 W to 280W.
+  *Socket SP3 (LGA(land grid array (LGA))).
+
+
+4. Genoa (Expected Fourth Generation):9004 series
+  *Expected to be released in the future (as of January 2022).
+  *Expected to be based on the "Zen 4" microarchitecture.
+  *Anticipated to be manufactured using a 5nm process node.
+  *Introduced up to 96 cores and 192 threads per socket.
+  *clock speed potentially exceeding 4.4 GHz.
+  *Expected to introduce significant performance improvements and new features.
+  *It supports DDR5(Double Data Rate 5 Synchronous Dynamic Random-Access) 
+  and also it supports up to 4800 MT/s.
+  *L3 cache memory supports  256 MB to 1152 MB.
+  *All the CPUs support 128 PCIe 5.0 lanes.
+  *And TDP(Thermal dissipation power) supports from 90W to 400W.
+  *Socket SP5 (LGA(land grid array (LGA))).
+  
+-> target uses
+* Artificial intelligence
+* Multi-cloud workloads
+* HPC(High performance Computing)
+* 5G-ready networks
+* Next-generation virtual networks
+
+4. Genoa-X(Expected Fourth Generation) and Bergamo: 9004 series
+  *Expected to be released in the future (as of January 2023).
+  *Expected to be based on the "Zen 4" microarchitecture.
+  *Anticipated to be manufactured using a 5nm process node.
+  *Introduced up to Genoa-X (96 cores and 192 threads per socket) but Bergamo (128 cores     and 256 threads per socket).
+  *Up to 12 CCD's (core complex die).
+  *It supports DDR5(Double Data Rate 5 Synchronous Dynamic Random-Access)
+   and also it supports up to 4800 MT/s.
+  *L3 cache memory supports  256 MB to 1152 MB.
+  *All the CPUs support 128 PCIe 5.0 lanes.
+  *And TDP(Thermal dissipation power) supports from 90W to 400W. 
+  *Socket SP5 (LGA(land grid array (LGA))).
+
+4. Siena(Expected Fourth Generation) : 8004 series
+  *Expected to be released in the future (as of January 2023).
+  *Expected to be based on the "Zen 4c" microarchitecture.
+  *Anticipated to be manufactured using a 5nm process node.
+  *Introduced up to   Siena(64 cores and 128 threads per socket)
+  *It supports DDR5(Double Data Rate 5 Synchronous Dynamic Random-Access) 
+   and also it supports up to 4800 MT/s.
+  *L3 cache memory supports  256 MB to 1152 MB.
+  *All the CPUs support 128 PCIe 5.0 lanes.
+  *And TDP(Thermal dissipation power) supports from 90W to 400W.
+  *Socket SP5 (LGA(land grid array (LGA))).
+
+5. Turin(Expected Fifth Generation) : 9005 series
+  *Expected to be released in the future (as of January 2025).
+  *Expected to be based on the "Zen 5" microarchitecture.
+  *Anticipated to be manufactured using a 7nm process node.
+  *Introduced up to Turin(192 cores and 384 threads per socket)
+  *It supports DDR5(Double Data Rate 5 Synchronous Dynamic Random-Access) it support up to 6TB means 6000GB. 
+  *Socket SP5 (LGA(land grid array (LGA))).
+
+
+-->Different between Ryzen , Threaddripper, and EPYC cpu's
+    1. Ryzen CPU:
+  *Clock Speed: base clock speeds ranging from around 3.0 GHz to 4.0 GHz or higher,depending on the specific model.
+  *DDR Support and Speed: Ryzen processors support DDR4 memory, DDR4 speeds can range from 2133 MHz to 3600 MHz and higher, depending on the RAM kit and motherboard support.
+  *Max DIMM Slots: which typically support up to 4 DIMM slots for DDR4 memory.
+  *L3 Cache: Ryzen CPUs have varying L3 cache sizes based on the specific model, ranging from 4 MB to 32 MB.
+  *AMD Ryzen CPUs: Offer a range of cores, from 4 cores (8 threads) in entry-level models to 16 cores (32 threads) in high-end desktop (HEDT) models.
+  *Application Usage: suited for consumer desktops and laptops, offering a balance of performance and efficiency for tasks such as gaming, content creation,and everyday computing.
+
+
+
+2. Threadripper CPU:
+   *Clock Speed: typically have base clock speeds ranging from around 3.0 GHz to 4.5 GHz or higher, depending on the specific model.
+   *DDR Support and Speed: Threadripper processors also support DDR4 memory, with similar speed ranges as Ryzen processors (2133 MHz to 3600 MHz and higher).
+   *Max DIMM Slots: Threadripper CPUs are designed for high-end desktop (HEDT) platforms and can support up to 8 DIMM slots for DDR4 memory, offering greater memory capacity compared to Ryzen.
+   *L3 Cache: Threadripper CPUs have larger L3 cache sizes compared to Ryzen, typically ranging from 32 MB to 128 MB depending on the specific model.
+   *AMD Threadripper CPUs: Threadripper CPUs offer higher core counts, ranging from 12 cores (24 threads) to 64 cores (128 threads) in the latest generations.
+   *Application Usage:Threadripper CPUs are  professional content creators, video editors,3D rendering,high end gamong and other demanding workloads that benefit from high core counts and memory capacity.
+
+
+  
+3. EPYC CPU:
+  *Clock Speed: EPYC processors are designed for server and data center applications and have base clock speeds ranging from around 2.0 GHz to 3.5 GHz or higher, depending on the specific model and generation.
+  *DDR Support and Speed: EPYC processors support DDR4 memory as well and ddr5, with speeds similar to consumer-grade Ryzen and Threadripper processors.
+  *Max DIMM Slots: EPYC CPUs are designed for multi-socket server configurations and can support a significantly higher number of DIMM slots, ranging from 8 to 32 DIMM slots per CPU   depending on the motherboard and configuration.
+  *L3 Cache: EPYC CPUs have larger L3 cache sizes compared to Ryzen and Threadripper, typically ranging from 64 MB to 256 MB depending on the specific model and generation.
+  *AMD EPYC CPUs: EPYC CPUs are designed for server and data center use, offering core counts ranging from 8 cores (16 threads) to 64 cores (128 threads) or more in multi-socket configurations.
+  *Application Usage:EPYC CPUs are designed for enterprise-level applications, cloud computing, virtualization, data analytics, and other server-centric tasks that require high scalability, reliability, and performance.
+
+
+
+
+------>what is different between CCD and IOD give an example and what is CCX <-------
+
+ 1. CCD (Core Complex Die):
+    * Function: The CCD contains CPU cores, cache memory (L3 cache), and related    computational elements. It's responsible for executing instructions, processing data, and performing computational tasks.
+    *Role: The CCD is the primary processing unit within the chiplet-based architecture, housing the actual computing power of the processor.
+    *Example: In an AMD EPYC processor, each CCD typically contains a cluster of CPU cores (e.g., 8 cores in a CCD for certain EPYC models), shared L3 cache among those cores, and interconnects for communication between cores within the CCD.
+
+ 2. IOD (I/O Die):
+    *Function: The IOD handles input/output operations, memory control, PCIe connectivity, and other I/O-related functions. It includes components such as memory controllers, PCIe controllers, interconnects, and other I/O interfaces.
+    *Role:The IOD acts as a central 56hub for data transfer between the CPU cores (CCDs), system memory, peripheral devices (e.g., GPUs, storage drives), and external interfaces (e.g., networking).
+    *Example: In an AMD EPYC processor, the IOD coordinates memory access, manages data transfers between the CPU cores (CCDs), accesses system memory (DDR4 or DDR5), handles PCIe lanes for connecting peripherals, and facilitates inter-chiplet communication within the processor package.
+  ->Example Illustration:
+   Let's take the AMD EPYC 7002 Series (Rome) as an example:
+
+*Example: A CCD in an EPYC 7002 Series processor might contain 8 CPU cores (Zen 2 architecture), shared L3 cache among those cores, and internal interconnects for core-to-core communication within the CCD.
+*IOD Example: The IOD in the same EPYC processor manages memory access (DDR4), PCIe lanes for peripheral connectivity, inter-chiplet communication, and other I/O functions.
+
+3. CCX (core complex or CPU complex):
+       * A CCX is a core complex, which is a grouping of CPU cores (usually 4 cores in most   Ryzen CPU's ) along with a shared L3 6cache and some resources like memory controller.
+       * A CCX is exist in the CCD, CCD is a physical component os the CPU that contains onr or more CCX's.
+       * For example, in many Ryzen processors based on Zen 2 architecture, a CCD contains two CCXs, totaling eight CPU cores.  
+     
+ 
+
+-->BIOS<--
+1.AMI BIOS (American megatrends international)
+  *AMIBIOS (also written as AMI BIOS) is the IBM PC-compatible BIOS that was formerly     developed and sold by American Megatrends since 1986. It is used on motherboards made by AMI and by other companies.
+
+2.EDK11
+  *
+
+
+-->OEM -> OEM stands for Original Equipment Manufacturer. It refers to a company or entity      that manufactures products or components that are used in another company's end product. 
+
+
+
+------>AMD EPYC<-------
+--> old projects
+1. Badami 
+  * code name-> trento - bardpeak - sles - os
+2. naples - diesel ,ethanol, grandstand {rhel 8, win 2016}
+3. Sharship - rome - ethanol, daytona {rhel 8.4, win 2019}
+4. Genesis - milan - ethanol, daytona 
+5. Stones - genoa - onyx, Quartz, ruby ,titanite {rhel 9, win 2022}
+6. Siena - shale, sunstone, cinnabar {rhel 9, win 2022}
+
+-->Current  projects<-- 
+7. Breithron - turin and genoa -> platforms or servers (galena, chalupa, purico ,volcano, onyx) {rhel 9.1 win 2022}
+
+Galeana:
+      Context: In AMD EPYC projects, "Galeana" could refer to a code name or internal designation for a specific generation or series of EPYC processors.
+      Example: AMD may use "Galeana" as a codename for an upcoming EPYC processor lineup, such as EPYC Galeana X.
+Chalupa:
+      Context: "Chalupa" in AMD EPYC projects might be a reference to a specific architecture or feature within EPYC processors, "possibly related to cache structures or memory management".
+      Example: AMD might introduce a new chalupa architecture in EPYC processors, "improving performance in memory-intensive applications".
+Purico:
+      Context: In AMD EPYC projects, "Purico" could signify a development milestone, revision, or "enhancement in EPYC processor technology".
+      Example: AMD might announce EPsYC Purico Edition processors with "improved power efficiency and security features".
+Volcano:
+      Context: "Volcano" in AMD EPYC projects may denote a "high-performance computing (HPC)" or data center-focused initiative, such as optimizing EPYC processors for large-scale data processing.
+      Example: AMD's EPYC Volcano initiative could involve partnerships with data centers to deploy EPYC processors for "AI and analytics workloads".
+Onyx:
+      Context: Within AMD EPYC projects, "Onyx" might represent a specific software tool, firmware update, or management feature tailored for EPYC server platforms.
+      Example: AMD could release the Onyx Management Suite, "providing advanced monitoring and control capabilities for EPYC-based servers".
+
+ ---->  working on weekly and PI testing 
+    1. weekly -> pre weekly, weekly, extended weekly 
+      * stability testing 
+
+    2. PI -> post intigration testing 
+      * Ater weekly test and converting to PI.
+      * more future testings.
+
+Stones - Genoa + Siena
+
+onyx will support both genoa and turin cpu. all depends on BIOS
+
+
+
+->to get the proccessore specification link -> amd.com/en/products/specifications/processors
+->fusegen link -> fusegen.amd.com
+->ingrdient table -> https://confluence.amd.com/pages/viewpage.action?spaceKey=SERVERDEBUG&title=Best+Known+Config+BKC

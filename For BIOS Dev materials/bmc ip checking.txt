@@ -1,0 +1,67 @@
+    link/ether 2e:c4:f7:5a:be:c7 brd ff:ff:ff:ff:ff:ff
+root@onyx-797c:~# [  178.008772] ftgmac100 1e690000.ftgmac eth0: Link is Down
+[  178.020569] ftgmac100 1e670000.ftgmac eth1: NCSI: No channel with link found,                                                                                                              configuring channel 0
+[  183.209524] ftgmac100 1e690000.ftgmac eth0: Link is Up - 1Gbps/Full - flow co                                                                                                             ntrol off
+^C
+root@onyx-797c:~# ip a
+1: lo: <LOOPBACK,UP,LOWER_UP> mtu 65536 qdisc noqueue qlen 1000
+    link/loopback 00:00:00:00:00:00 brd 00:00:00:00:00:00
+    inet 127.0.0.1/8 scope host lo
+       valid_lft forever preferred_lft forever
+    inet6 ::1/128 scope host
+       valid_lft forever preferred_lft forever
+2: eth1: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 qdisc pfifo_fast qlen 1000
+    link/ether 00:00:1a:1e:79:7d brd ff:ff:ff:ff:ff:ff
+    inet 169.254.97.236/16 brd 169.254.255.255 scope link eth1
+       valid_lft forever preferred_lft forever
+    inet6 fe80::200:1aff:fe1e:797d/64 scope link
+       valid_lft forever preferred_lft forever
+3: eth0: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 qdisc pfifo_fast qlen 1000
+    link/ether 00:00:1a:1e:79:7c brd ff:ff:ff:ff:ff:ff
+    inet 169.254.148.205/16 brd 169.254.255.255 scope link eth0
+       valid_lft forever preferred_lft forever
+    inet6 fe80::200:1aff:fe1e:797c/64 scope link
+       valid_lft forever preferred_lft forever
+4: sit0@NONE: <NOARP> mtu 1480 qdisc noop qlen 1000
+    link/sit 0.0.0.0 brd 0.0.0.0
+5: usb0: <NO-CARRIER,BROADCAST,MULTICAST,UP> mtu 1500 qdisc pfifo_fast qlen 1000
+    link/ether 2e:c4:f7:5a:be:c7 brd ff:ff:ff:ff:ff:ff
+root@onyx-797c:~# ipmitool lan print
+Set in Progress         : Set Complete
+Auth Type Support       :
+Auth Type Enable        : Callback :
+                        : User     :
+                        : Operator :
+                        : Admin    :
+                        : OEM      :
+IP Address Source       : DHCP Address
+IP Address              : 0.0.0.0
+Subnet Mask             : 255.255.255.255
+MAC Address             : 00:00:1a:1e:79:7c
+Default Gateway IP      : 0.0.0.0
+Default Gateway MAC     : 00:00:00:00:00:00
+802.1q VLAN ID          : Disabled
+RMCP+ Cipher Suites     : 17
+Cipher Suite Priv Max   : aaaaaaaaaaaaaaa
+                        :     X=Cipher Suite Unused
+                        :     c=CALLBACK
+                        :     u=USER
+                        :     o=OPERATOR
+                        :     a=ADMIN
+                        :     O=OEM
+Bad Password Threshold  : Not Available
+root@onyx-797c:~# ipmitool lan set 1 ipsrc static
+root@onyx-797c:~# ipmitool lan set 1 ipaddr 10.22.245.167
+Setting LAN IP Address to 10.22.245.167
+root@onyx-797c:~# ipmitool lan set 1 netmask 255.255.255.0
+Setting LAN Subnet Mask to 255.255.255.0
+root@onyx-797c:~# ipmitool lan set 1 defgw ipaddr 10.22.245.254
+Setting LAN Default Gateway IP to 10.22.245.254
+root@onyx-797c:~# [  384.968760] ftgmac100 1e690000.ftgmac eth0: Link is Down
+[  385.246611] ftgmac100 1e670000.ftgmac eth1: NCSI: No channel with link found, configuring channel 0
+[  388.089423] ftgmac100 1e690000.ftgmac eth0: Link is Up - 1Gbps/Full - flow control off
+[  423.458746] ftgmac100 1e690000.ftgmac eth0: Link is Down
+[  457.769430] ftgmac100 1e690000.ftgmac eth0: Link is Up - 1Gbps/Full - flow control off
+[  496.248765] ftgmac100 1e690000.ftgmac eth0: Link is Down
+[  499.369403] ftgmac100 1e690000.ftgmac eth0: Link is Up - 1Gbps/Full - flow control off
+^C

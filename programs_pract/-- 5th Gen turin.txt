@@ -1,0 +1,6 @@
+--> 5th Gen
+* TURIN = Code name 
+* Product line = 9005 series releas at 2025
+* Cores = 192 x Zen 5 (384 threads)
+* DDR5 supports up to 6000 MT/s 
+

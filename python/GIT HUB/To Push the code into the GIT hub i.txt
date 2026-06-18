@@ -1,0 +1,31 @@
+---> To Push the code into the GIT hub if repository already exist 
+cd → Navigate to the project folder.
+git init → Initialize the repository.
+git remote add origin → Link your GitHub repository.
+git branch -M main → Ensure the branch is named main.
+git add . → Stage your changes.
+git commit -m → Commit your changes with a message.
+git push -u origin main → Push your code to GitHub.
+
+
+--> To push the files required files 
+cd path/to/your/project → Navigate to your project folder.
+git init → Initialize the Git repository.
+git remote add origin → Link your local repo to GitHub.
+git branch -M main → Ensure the branch is named main.
+git add path/to/your/file → Stage a single file.
+git commit -m "Your message" → Commit the staged file.
+git push origin main → Push the committed file to GitHub.
+
+
+---> To create with push the code 
+Create a GitHub repository using gh repo create your-username/your-repo.
+Navigate to your project using cd.
+Initialize Git with git init.
+Link your local repository to GitHub using git remote add origin.
+Rename your branch to main using git branch -M main.
+Stage your changes with git add ..
+Commit your changes with git commit -m "message".
+Push your changes to GitHub using git push -u origin main.
+
+

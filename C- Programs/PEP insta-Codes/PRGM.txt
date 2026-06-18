@@ -1,0 +1,260 @@
+================ BASIC NUMBER PROBLEMS ================
+
+1. Find factorial of a number - C/P - NVIDIA
+2. Print Fibonacci series up to N terms - C/P - Intel
+3. Check whether a number is prime - C/P - AMD
+4. Reverse a number - C/P
+5. Check whether a number is palindrome - C/P
+6. Check whether a number is Armstrong number - C/P
+7. Find sum of digits of a number - C/P
+8. Find GCD of two numbers - C/P
+9. Find LCM of two numbers - C/P
+10. Check whether a number is power of two - C/P - NVIDIA
+11. Check whether number is even or odd - C/P
+12. Find largest among three numbers - C/P
+13. Count digits in a number - C/P
+14. Check perfect square - C/P
+15. Check perfect cube - C/P
+16. Print prime numbers in a range - C/P
+17. Check perfect number - C/P
+18. Check strong number - C/P
+19. Check Automorphic number - C/P
+20. Check Harshad (Niven) number - C/P
+21. Check Abundant number - C/P
+22. Check Friendly pair numbers - C/P
+23. Replace all 0's with 1 in an integer - C/P
+24. Check if number can be expressed as sum of two prime numbers - C/P
+25. Count occurrences of digit x in a number - C/P
+26. Count numbers having exactly x divisors - C/P
+
+================ MATHEMATICAL PROBLEMS ================
+
+27. Find power using recursion - C/P
+28. Find trailing zeros in factorial - C/P - Amazon
+29. Find prime factors of a number - C/P
+30. Find largest prime factor - C/P
+31. Square root using Babylonian method - C/P
+32. Find sum of primes up to N - C/P
+33. Find sum of primes between two numbers - C/P
+34. Find digital root of number - C/P
+35. Sum of multiples of 3 and 5 - C/P
+36. Find area of triangle given three sides - C/P
+37. Addition of two fractions - C/P
+38. Calculate area of circle - C/P
+39. Find roots of quadratic equation - C/P
+40. Calculate maximum number of handshakes among people - C/P
+41. Find permutations where n people occupy r seats - C/P
+42. Find last non-zero digit in factorial - C/P
+
+================ NUMBER CONVERSION ================
+
+43. Decimal to binary conversion - C/P
+44. Binary to decimal conversion - C/P
+45. Decimal to hexadecimal conversion - C/P
+46. Octal to decimal conversion - C/P
+47. Decimal to octal conversion - C/P
+48. Binary to octal conversion - C/P
+49. Octal to binary conversion - C/P
+50. Convert number to words - C/P
+
+================ STRING PROBLEMS ================
+
+51. Reverse a string - C/P - NVIDIA
+52. Check whether string is palindrome - C/P
+53. Find length of string without strlen() - C/P - Intel
+54. Check if two strings are anagrams - C/P - Amazon
+55. Reverse words in a sentence - C/P
+56. Find longest common prefix among strings - C/P
+57. Count vowels in string - C/P
+58. Count words in string - C/P
+59. Count character frequency in string - C/P
+60. Remove duplicate characters in string - C/P
+61. Remove specific character from string - C/P
+62. Find maximum occurring character - C/P
+63. Concatenate two strings without strcat() - C/P
+64. Reverse string using pointers - C/
+65. Palindrome check using recursion - C/P
+66. Find number of occurrences of a character in a string - C/P
+67. Find number of occurrences of a word in a string - C/P
+68. Count frequency of each word in a string - C/P
+69. Remove adjacent duplicates recursively in a string - C/P
+70. Find all palindromic partitions of a string - C/P
+
+================ ARRAY PROBLEMS ================
+
+71. Find second largest element in array - C/P - NVIDIA
+72. Find second smallest element in array - C/P
+73. Find frequency of elements in array - C/P
+74. Remove duplicates from array - C/P
+75. Rotate array by K positions - C/P - Amazon
+76. Find kth smallest element in array - C/P
+77. Maximum sum subarray (Kadane algorithm) - C/P - Amazon
+78. Find median of array - C/P
+79. Find distinct elements in array - C/P
+80. Find common elements between arrays - C/P
+81. Find maximum difference between elements - C/P
+82. Sum of even numbers in array - C/P
+83. Find mode of array - C/P
+84. Sort array containing only 0,1,2 without sorting algorithm - C/P
+85. Move negative elements to one side of array - C/P
+86. Find union and intersection of two sorted arrays - C/P
+87. Minimize maximum difference between heights - C/P
+88. Minimum jumps to reach end of array - C/P
+89. Find duplicate in array of N+1 integers - C/P
+90. Merge two sorted arrays without extra space - C/P
+91. Count inversion in array - C/P
+92. Best time to buy and sell stock - C/P
+93. Find pairs with given sum in array - C/P
+94. Find subarray with sum equal to zero - C/P
+95. Find common elements in three sorted arrays - C/P
+96. Rearrange array with alternating positive and negative numbers - C/P
+97. Find elements appearing more than n/k times in array - C/P
+98. Find longest increasing subsequence in array - C/P
+99. Find smallest missing positive number in array - C/P - Amazon
+100. Find kth maximum and minimum element in array - C/P
+
+================ SORTING ================
+
+101. Bubble sort - C/P
+102. Selection sort - C/P
+103. Merge sort - C/P - Amazon
+104. Quick sort - C/P - Amazon
+105. Sort strings lexicographically - C/P
+
+================ LINKED LIST ================
+
+106. Reverse linked list - C/ - NVIDIA
+107. Find middle element of linked list - C/
+108. Detect loop in linked list - C/ - Amazon
+109. Merge two sorted linked lists - C/
+110. Delete node from linked list - C/
+111. Count nodes in linked list - C/
+112. Sum elements in linked list - C/
+113. Doubly linked list insertion - C/
+114. Circular linked list operations - C/
+115. Sort linked list - C/
+
+================ STACK ================
+
+116. Implement stack using array - C/
+117. Implement stack using linked list - C/
+118. Reverse stack using recursion - C/
+119. Check balanced parentheses using stack - C/P - Amazon
+120. Sort stack using recursion - C/
+
+================ QUEUE ================
+
+121. Implement queue using array - C/
+122. Implement circular queue - C/
+123. Implement priority queue - C/
+124. Queue using linked list - C/
+
+================ TREES ================
+
+125. Binary tree traversals - C/ - NVIDIA
+126. Find height of binary tree - C/
+127. Count nodes in binary tree - C/
+128. Count leaf nodes in binary tree - C/
+129. Check if tree is BST - C/
+130. Sum elements in binary tree - C/
+131. Maximum depth of tree - C/
+132. Minimum depth of tree - C/
+133. kth smallest element in BST - C/
+
+================ BIT MANIPULATION ================
+
+134. Count set bits in integer - C/P - NVIDIA
+135. Check power of two using bitwise operator - C/P
+136. Swap numbers using XOR - C/P
+137. Find non-repeating element using XOR - C/P
+138. Set ith bit of number - C/P
+139. Clear ith bit of number - C/P
+140. Toggle ith bit - C/P
+141. Find rightmost set bit - C/P
+142. Count bits required to convert A to B - C/P
+143. Multiply number by 2 using bit shift - C/P
+144. Divide number by 2 using bit shift - C/P
+145. Find two non-repeating numbers in array - C/P
+146. Find missing number using XOR - C/P
+147. Reverse bits of number - C/P
+148. Check power of four using bit manipulation - C/P
+
+================ POINTER QUESTIONS ================
+
+149. Swap two numbers using pointers - C/ - NVIDIA
+150. Find length of string using pointers - C/
+151. Reverse string using pointers - C/
+152. Traverse array using pointer arithmetic - C/ - Intel
+153. Pointer to pointer example - C/
+154. Dynamic memory allocation using malloc - C/ - Amazon
+155. Dynamic memory allocation using calloc - C/
+156. Free dynamically allocated memory - C/
+157. Reallocate memory using realloc - C/
+158. Function pointer example - C/ - NVIDIA
+159. Callback function using function pointer - C/
+160. Pointer to array vs array of pointers - C/
+161. Create dynamic 2D array using pointers - C/
+162. Pointer arithmetic with multidimensional arrays - C/
+163. Linked list implementation using pointers - C/
+
+================ STRUCTURE QUESTIONS (C) ================
+
+164. Create structure to store student details - C/
+165. Store and display employee details using structure - C/
+166. Find student with highest marks using structure array - C/
+167. Create and print array of structures - C/
+168. Pass structure to function - C/ - Intel
+169. Return structure from function - C/
+170. Access structure members using pointer - C/ - NVIDIA
+171. Difference between structure and union - C/ - AMD
+172. Nested structure example - C/
+173. Structure with dynamic memory allocation - C/
+174. Structure with function pointer - C/ - NVIDIA
+175. Linked list node using structure - C/
+176. Read and write structure to file - C/
+177. Sort structure array based on field - C/ - Amazon
+178. Use typedef with structure - C/
+
+================ RECURSION / ADVANCED PROBLEMS ================
+
+179. Find sum of digits using recursion - C/P
+180. Check palindrome number using recursion - C/P
+181. Print Nth row of Pascal's triangle - C/P
+182. Generate balanced parentheses combinations - C/P
+183. Generate N-bit binary numbers with more 1s than 0s - C/P
+184. Generate all subsets of a set - C/P
+
+================ MATRIX / GRAPH / ADVANCED ================
+
+185. Find sum of elements in each row and column of matrix - C/P
+186. Find maximum rectangle of 1s in binary matrix - C/P
+
+================ DATA STRUCTURES IMPLEMENTATION ================
+
+187. Implement hash table using chaining - C/
+188. Implement hash table using linear probing - C/
+189. Implement heap with insert and extract operations - C/
+190. Implement trie with insert and search operations - C/
+
+================ SPECIAL PROBLEMS ================
+
+191. Count number of days in given month and year - C/P
+192. Find quadrant in which coordinate lies - C/P
+193. Count possible decoding of digit sequence - C/P
+194. Find sum of even Fibonacci numbers below a limit - C/P
+195. Find factorial of large number - C/P
+196. Count set bits in binary representation - C/P
+197. Reverse order of words without reversing characters - C/P
+198. Find occurrences of each digit in number - C/P
+199. Find sum of digits of factorial - C/P
+200. Find sum of elements in binary tree - C/
+
+================ EXTRA ARRAY / INTERVIEW ================
+
+201. Find subarray with given sum - C/P
+202. Find pair with given sum in sorted array - C/P
+203. Find equilibrium index of array - C/P
+204. Rearrange array elements alternatively - C/P
+205. Find leaders in an array - C/P
+206. Find majority element in array - C/P
+207. Count inversion pairs in array - C/P

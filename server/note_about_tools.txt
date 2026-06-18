@@ -1,0 +1,137 @@
+--> ATM -> Asynchronous transfer mode
+
+* ATM stands for Asynchronous transfer mode is a technology used in the wide - area networks
+  to efficiently to organize and transmit the the information.
+* Practically in the  ATM we will select the BIOS like (AMI,EDKII)
+* And we can see the test instructions.
+* In my work list --> (like twst dtails, Depoyment details, commant , set up test).
+
+*Imagine a scenario where a BIOS validation team needs to test the firmware's compatibility 
+ and performance across various hardware configurations. 
+ Each configuration may consist of different components such as CPUs, motherboards, memory modules, and peripherals.
+
+-->BMC -> (Baseboard Management Controller)
+
+* its an specilized micro controller embedded on server - grade motherboards.
+  it provides out-of-band management capabilities for monitoring, controlling, and 
+  managing server hardware independently of the main CPU and operating system. 
+
+* Components : BMC typically consits of a dedicated microcontroller, memory, firmware 
+IPMI - intelligent platform management interface and 
+interface for communication with other system components. 
+
+How is BMC Used in BIOS Validation?
+*Remote Access
+*Monitoring and Debugging
+*BIOS Configuration
+*Power Management
+
+-> what we can see in the BMC 
+  * we can see some options like
+      > Operations 
+          1. Factory test
+          2. KVM
+          3. Firmware
+                 * we should check firmware version like, BMC, HOST, SCM FPGA, HPM FPGA, VRCBundle Firmware.
+                 * And later we should update or flash the bios firmware then its complted it will show HOST version 
+          4. Reboot BMC
+          5. SOL console
+          6. Server power operations
+             *while flashing the bios we shold power off the system after flash reboot. 
+          7. Virtual media 
+
+KVM -> test management tool  
+  * KVM is available at BMC options.
+  * in this KVM we can see linux command prompt to test by following the instruction 
+
+RAS -> It standas for Reliability, Availability, and Servicebility testing.
+       *Reliability Testing:ensuring it functions consistantly without errors or failures overf time .
+       *Availability Assessment:to evaluate how accessible and responsivness the bios is during suystem boot-up, firmware updates, or configuration changes, ensuring users can easily access and interact.
+       *Serviceability Checks:To determine how easily the BIOS can be maintained, repaired, or upgraded, including tests to verify backup integrity, recovery procedures, and firmware update compatibility.
+       *Error Detection and Reporting:To detect errors or bugs in the BIOS code that could lead to system failures or malfunctions, including tests for memory leaks, hardware initialization issues, and peripheral compatibility problems.
+       *Compliance Verification:To ensure the BIOS firmware complies with industry standards such as UEFI specifications or security protocols like Secure Boot, guaranteeing interoperability and adherence to security standards.
+
+
+--> SUIT 
+  * SUIT is a the server we have to reserve it.
+  * we have to reserve the suit for firmware update, flash, and test.
+  * we have to reserve befoe going to test.
+
+-->There are two test  
+   1. weekly testing
+        * extended weekly testing.
+        * weekly test suits will provide by administrator 
+        * this test included stability testing   
+   2. PI testing 
+        * After weekly testing then PI test will start, like after bios updated and tested. 
+
+--> ChangeGear
+
+
+
+--> TYPES of Manual testing<--
+
+  1. Unit testing 
+       * Focus on the smallest element of software design, modules,methods.
+       * S/W engineer --> module to be tested
+                      --> module to be tested<-- result --> test cases interface, local data structure, error handling paths, boundaries.
+                      --> module to be tested
+  2. Integration Testing 
+  3. System Testing
+  4. Acceptance testing 
+  5. Regression testing 
+      * regression means errors that occur due some action or activites in a system.
+      * In IT world "regression means the (return of a bug)".
+      * Regression testing means the testing proccess that is done to find the regression in the system after doing any change in the product. 
+      * if you re-running the test case or new changes made then bug again will come. 
+  --> when required
+      * there is a changes in requirments and code is modified according to the requirement.
+      * New features is added to s/w
+      * defect fixing 
+      * performance issue fix
+-> techniques are 
+    * reset all 
+    * regression test selection 
+    * prioritization of test cases
+ 
+ 
+  6. Performance Testing
+  7. Security Testing 
+  8. Usability Testing 
+  9. Compatibility
+  10.Accessibility Testing
+  11.Localization Testing
+
+-->Automation testings<--
+  * Automation testing in embedded systems involves using automated tools and scripts to test the software and hardware interactions within embedded devices. this ensures that the embedded system functions correctly under various conditions and meets the specified requirments.
+
+for example:-- Testing the formwarer os a smart thermostat.
+
+     1.Test setup:-
+*An automated test frame work is set up with a test controller connected  to the smart thermostat.
+*Sensors and actuators simulate real-world conditions (e.g., temperature changes).
+
+     2. Automated test cases:
+     *Temparature control test: The script changes the ambient temperature and verifies that the thermostat correctly adjusts the heating/cooling system.
+     *User Interface Test:The script simulates user inputs on the thermostat interface and verifies the responses.
+     *Power Cycle Test: The script powers the thermostat on and off repeatedly to ensure it restarts correctly and retains settings.
+   
+    3.Execution and Reporting:
+*The automated tests run continuously, and results are logged and reported.
+*Any failures are flagged for further investigation.
+
+
+ different between manual and automation.
+ 
+
+
+
+
+
+
+
+
+
+
+
+
